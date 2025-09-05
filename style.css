@@ -1,0 +1,45 @@
+body{
+    background-image: url(pexels-florencia-potter-82066-351283.jpg);
+    background-size: cover;         /* Faz a imagem cobrir toda a tela */
+    background-repeat: no-repeat;   /* Evita repetição da imagem */
+    background-position:top; 
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;  
+
+}
+.Center{
+    border: 1px solid rgb(0, 0, 0);
+    height: 500px;
+    width: 500px;
+    border-radius: 15px;
+    margin-top: 130px;
+    backdrop-filter: blur(10px);   /* Suporte para Safari/Chrome */
+    box-shadow: 0 4px 32px rgba(0,0,0,0.4);/* Sombra opcional */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+
+
+}
+.IOS, .Android {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #000;
+    height: 80px;
+    width: 300px;
+    line-height: 80px;
+    font-size: 1.2em;
+    margin: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: background 0.2s;
+}
+.IOS:hover, .Android:hover {
+    background: #e0e0e0;
+}
